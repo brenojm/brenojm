@@ -4,28 +4,18 @@
 <h3 align="center">A passionate Full-Stack developer from Brazil</h3>
 <img align="right" alt="Coding" width="400" src="https://t4.ftcdn.net/jpg/03/13/40/45/360_F_313404541_e9YZ3pht6oEEkMXuhxTboqXA2B2ShNnC.jpg">
 
-
-
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🔭 I’m currently studying **Information Technology at FAETERJ**
-
-- 🌱 I’m currently learning **Python**
-
-- 💬 Ask me about **C#, Java & JavaScript**
-
+- 💼 I'm a **Mid-Level Systems Analyst & Full-Stack Developer** with ~4 years of experience
+- 🔭 I work with **Java, Spring Boot, Kafka, Angular, React and .NET**, building large-scale systems in the energy sector
+- 🎓 I also **teach and mentor** software residency students at Serratec
+- 💬 Ask me about **Java, Spring Boot, Kafka, Angular & system design**
 - 📫 Reach me at **breno.jm25@gmail.com**
-
 - ⚡ Fun fact **I'm an aviation and Formula 1 fan**
-
-- 🌐 Access my Portfolio at <a href="https://brenomagrani.tech/" target="blank">brenomagrani.tech</a>
+- 🌐 Access my Portfolio at <a href="https://brenomagrani.dev/" target="blank">brenomagrani.dev</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/breno-magrani-88415222a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="breno-magrani-88415222a" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/brenomagrani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="brenomagrani" height="30" width="40" /></a>
 <a href="https://instagram.com/brenomagrani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="brenomagrani" height="30" width="40" /></a>
-<a href="https://discord.gg/BR3N0#4826" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="BR3N0#4826" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
